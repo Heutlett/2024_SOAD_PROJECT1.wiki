@@ -1,5 +1,0 @@
-El lenguaje de programación que se va a utilizar para este proyecto es **C#** con el framework de **ASP.Net Core**.
-
-El lenguaje seleccionado para la implementación de este proyecto de programación es C# junto con el framework .NET. Un factor determinante en la elección de C# y ASP.NET core fue la integración incorporada de Swagger - OpenAPI, una herramienta que constituye un requisito esencial para el desarrollo de este proyecto.
-
-Adicionalmente, se tomó en consideración el hecho de que C# con .NET proporciona una plataforma eficiente, rápida y modular, lo cual es fundamental para el desarrollo exitoso de un proyecto de la magnitud y naturaleza del API que actualmente se encuentra en desarrollo. Esta combinación de características y funcionalidades posiciona a C# y .NET como la elección óptima para cumplir con los requisitos técnicos y alcanzar los objetivos del proyecto de manera eficiente y efectiva.
