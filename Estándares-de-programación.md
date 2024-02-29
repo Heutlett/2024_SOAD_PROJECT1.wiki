@@ -9,4 +9,5 @@ Para el proyecto se decidió seguir los siguientes estándares:
 
 ### Repositorio de Github
 * Para cada nuevo feature que se desarrolla, se crea un nuevo branch para permitir aislar y desarrollar estas funcionalidades en entornos separados.
-* Para 
+* Después de que cada feature terminado se debe hacer un merge a la rama Develop para integrar los nuevos cambios y revisar que todo esté funcionando correctactemente.
+* Al finalizar la etapa de desarrollo se debe subir los cambios del branch Develop a la rama del Main.
