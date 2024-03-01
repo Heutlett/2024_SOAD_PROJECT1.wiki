@@ -12,6 +12,21 @@ Como se puede observar, la consulta de las comidas que se desea realizar se va a
 * CourseType2:
 
 El resultado retornado viene en una estructura como la siguiente: 
-`{
-hola
-}`
+
+***
+
+{
+    "data": {
+        "RecommendenMeals": [
+            {
+                "Name":"string",
+                "CourseType":"string"
+            }
+          ]
+     },
+    "success": bool,
+    "message": string
+}
+
+
+***
