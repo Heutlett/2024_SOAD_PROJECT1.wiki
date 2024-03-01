@@ -13,4 +13,4 @@ Para el proyecto se decidió seguir los siguientes estándares:
 * Al finalizar la etapa de desarrollo se debe subir los cambios del branch Develop a la rama del Main.
 * El flow de trabajo debe seguir la siguiente estructura:
 
-[Flujo de Trabajo de Git](https://drive.google.com/file/d/1mdm3fNyu3LbF27NmpW9-T5PWycZ8YP4z/view?usp=sharing)
+![Flujo de Trabajo de Git](https://drive.google.com/file/d/1mdm3fNyu3LbF27NmpW9-T5PWycZ8YP4z/view?usp=sharing)
