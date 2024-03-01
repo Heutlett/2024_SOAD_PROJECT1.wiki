@@ -13,4 +13,4 @@ Para el proyecto se decidió seguir los siguientes estándares:
 * Al finalizar la etapa de desarrollo se debe subir los cambios del branch Develop a la rama del Main.
 * El flow de trabajo debe seguir la siguiente estructura:
 
-         [Flujo de Trabajo de Git](https://lucid.app/lucidchart/bda18154-6865-4e64-9fb2-a60ebd37e770/edit?viewport_loc=458%2C-148%2C1317%2C1458%2C0_0&invitationId=inv_84f743d8-88e2-4251-ae89-0385634ba33c)
+[Flujo de Trabajo de Git](https://lucid.app/lucidchart/bda18154-6865-4e64-9fb2-a60ebd37e770/edit?viewport_loc=458%2C-148%2C1317%2C1458%2C0_0&invitationId=inv_84f743d8-88e2-4251-ae89-0385634ba33c)
