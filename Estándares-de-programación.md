@@ -12,5 +12,5 @@ Para el proyecto se decidió seguir los siguientes estándares:
 * Después de que cada feature terminado se debe hacer un merge a la rama Develop para integrar los nuevos cambios y revisar que todo esté funcionando correctactemente.
 * Al finalizar la etapa de desarrollo se debe subir los cambios del branch Develop a la rama del Main.
 * El flow de trabajo debe seguir la siguiente estructura:
+![proj1-soa](https://github.com/Heutlett/2024_SOAD_PROJECT1/assets/48971793/3f8916e8-71af-4815-b556-ae53c2cab6ed)
 
-![Flujo de Trabajo de Git](https://lucid.app/lucidchart/bda18154-6865-4e64-9fb2-a60ebd37e770/edit?invitationId=inv_84f743d8-88e2-4251-ae89-0385634ba33c)
