@@ -16,16 +16,27 @@ El resultado retornado viene en una estructura como la siguiente:
 ***
 
 {
+
     "data": {
+
         "RecommendenMeals": [
+
             {
+
                 "Name":"string",
+
                 "CourseType":"string"
+
             }
+
           ]
+
      },
+
     "success": bool,
+
     "message": string
+
 }
 
 
