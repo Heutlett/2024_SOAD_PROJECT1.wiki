@@ -10,5 +10,5 @@ Las secciones de la documentación son las siguientes:
 
 1. [Argumentos del API](https://github.com/Heutlett/2024_SOAD_PROJECT1/wiki/Argumentos-del-API)
 
-1. Diagramas del proyecto: [Diagrama del proyecto](https://github.com/Heutlett/2024_SOAD_PROJECT1/wiki/Diagramas-del-Proyecto)
+1. [Diagrama del proyecto](https://github.com/Heutlett/2024_SOAD_PROJECT1/wiki/Diagramas-del-Proyecto)
 
